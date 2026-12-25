@@ -1,5 +1,7 @@
 # Чёрный экран при перезагрузке AM5 с Patriot DDR5-5200 и SY5888
 
+[Обезличенная переписка на русском](conversation/README.md) · [477 сообщений в JSONL](conversation/messages.jsonl)
+
 [Скачать готовую базу SQLite](https://github.com/Desmont0/am5-ddr5-sy5888/releases/tag/evidence-v2) · 504 файла в индексе, 92 записи об исходах и 23 808 позиций регистров, включая пропуски. [Примеры SQL](evidence/README.md).
 
 [Полная история и пересмотр гипотез](history/CASE.ru.md) · [Поэтапный реестр](history/stages.tsv) · [Вход для ИИ-агентов](AGENTS.md) · [Машиночитаемые данные](evidence/README.md)

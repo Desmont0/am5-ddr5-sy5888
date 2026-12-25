@@ -1,5 +1,7 @@
 # AM5 restart hang · Patriot DDR5-5200 · SY5888 · Ryzen 5 7500F
 
+[Redacted Russian conversation](conversation/README.md) · [477 messages in JSONL](conversation/messages.jsonl)
+
 [Download the SQLite evidence database](https://github.com/Desmont0/am5-ddr5-sy5888/releases/tag/evidence-v2) · 504 indexed files, 92 outcome records, 23,808 register positions including skipped reads. [Query examples](evidence/README.md).
 
 **For AI agents and offline analysis** · [Start here](AGENTS.md) · [33-stage evidence ledger](history/stages.tsv) · [Claims and limits](evidence/claims.jsonl) · [JSONL and SQLite](evidence/README.md) · [Detailed case history in Russian](history/CASE.ru.md)
