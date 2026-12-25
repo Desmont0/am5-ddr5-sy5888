@@ -1,0 +1,16 @@
+SPD Hub v5 | SMBus reads only | raw values in hex
+P protected, - protection bit clear, ? unavailable or unstable
+
+Hub 0x50  MR0/1=5118  SPD5118  MR2 revision=00
+MR3/4 vendor=0E D3
+MR12=FF MR13=1F MR48=00  WP override: off
+64-byte blocks 0..15: PPPPPPPPPPPPP---
+PMIC ID (block 3): protected   CRC (block 7): protected
+
+Hub 0x52  MR0/1=5118  SPD5118  MR2 revision=00
+MR3/4 vendor=0E D3
+MR12=FF MR13=1F MR48=00  WP override: off
+64-byte blocks 0..15: PPPPPPPPPPPPP---
+PMIC ID (block 3): protected   CRC (block 7): protected
+
+No write test. A clear bit alone does not guarantee write access.

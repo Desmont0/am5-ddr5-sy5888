@@ -1,0 +1,6 @@
+
+PMIC v13 FINAL tick=31 RTC=3:59:45
+Previous 48:08/02 4A:08/02
+Current  48:08/02 4A:08/02
+Verify   48:08/02 4A:08/02
+PRE-WARM prediction: HANG

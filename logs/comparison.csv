@@ -1,0 +1,9 @@
+trial,mode,start,end,next_boot,seconds_from_menu_to_start,window_s,to_next_menu_s,reads,pmic,outcome
+1,A,19:30:2,19:30:3,19:30:15,,1,12,0,not sampled,DIRECT
+2,C,19:30:21,19:30:51,19:31:4,6,30,13,480,00/00 both,DIRECT
+3,B,19:31:7,19:31:37,19:31:49,3,30,12,0,not sampled,DIRECT
+4,D,19:31:53,19:32:23,19:32:35,4,30,12,12000,00/00 both,DIRECT
+5,B,19:32:37,19:33:7,19:33:20,2,30,13,0,not sampled,DIRECT
+6,D,19:33:23,19:33:53,19:34:5,3,30,12,12000,00/00 both,DIRECT
+7,A,19:34:8,19:34:9,19:34:51,3,1,42,0,not sampled,POWER RECOVERY
+8,C,19:34:53,19:35:23,19:35:36,2,30,13,480,00/00 both,DIRECT

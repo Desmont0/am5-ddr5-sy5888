@@ -1,0 +1,4 @@
+AMD SMBus v9 | STATUS ONLY | no SPD or PMIC transactions
+1022:790B rev71  00:14.0  port B00  Initial: 06
+Host status acknowledged: 06  Readback: 00
+Pre-warm check OK. Final status check follows USB flush.

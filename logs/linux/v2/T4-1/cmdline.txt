@@ -1,0 +1,1 @@
+BOOT_IMAGE=/boot/vmlinuz-lts modules=loop,squashfs,sd-mod,usb-storage quiet pmstep=4 pmhow=noGPUdriver reboot=warm,efi nomodeset module_blacklist=nouveau console=tty0

@@ -1,0 +1,5 @@
+V17--
+tick=0 RTC=5:8:12
+ENTRY 48:08/02 4A:08/02
+Stopped: mismatch, error or status persists. No reboot.
+STOP 48:08/02 4A:08/02

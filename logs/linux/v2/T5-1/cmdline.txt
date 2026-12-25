@@ -1,0 +1,1 @@
+BOOT_IMAGE=/boot/vmlinuz-lts modules=loop,squashfs,sd-mod,usb-storage quiet pmstep=5 pmhow=aspmFirmware reboot=warm,efi pcie_aspm=off console=tty0

@@ -1,0 +1,6 @@
+
+PMIC v13 START tick=0 RTC=4:0:23
+Previous 48:00/00 4A:00/00
+Current  48:00/00 4A:00/00
+Verify   48:00/00 4A:00/00
+Estimate: PASS

@@ -1,0 +1,6 @@
+
+PMIC v13 FINAL tick=2 RTC=4:3:25
+Previous 48:00/00 4A:00/00
+Current  48:00/00 4A:00/00
+Verify   48:00/00 4A:00/00
+PRE-WARM prediction: PASS

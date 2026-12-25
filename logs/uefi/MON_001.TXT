@@ -1,0 +1,6 @@
+
+PMIC v13 START tick=0 RTC=3:59:14
+Previous 48:08/02 4A:08/02
+Current  48:08/02 4A:08/02
+Verify   48:08/02 4A:08/02
+Estimate: HANG

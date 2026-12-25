@@ -1,0 +1,6 @@
+v31 trial 8 D COLD after ExitBootServices
+ARMED tick=0 RTC=19:52:10
+P31 WAIT D!
+NEXT BOOT tick=1 RTC=19:52:23
+FOLLOWUP D DIRECT
+P31 CLOSED!

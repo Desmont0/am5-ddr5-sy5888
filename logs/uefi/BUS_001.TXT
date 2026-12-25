@@ -1,0 +1,23 @@
+Bus probe v7 | SMBus reads only | raw values in hex
+P protected, - protection bit clear, ? unavailable or unstable
+I2C masters: 04  SMBus handles: 01
+Selected SMBus handle: 00  I2C master on same handle: not found
+E49D33ED-513D-4634-B698-6F55AA751C1B
+09576E91-6D3F-11D2-8E39-00A0C969723B
+4CF5B200-68B8-4CA5-9EEC-B23E3F50029A
+
+Hub 0x50  MR0/1=5118  SPD5118  MR2 revision=00
+MR3/4 vendor=0E D3
+Ajiatek MR11=00 MR18=00 MR27=00
+MR12=FF MR13=1F MR48=00  WP override: off
+64-byte blocks 0..15: PPPPPPPPPPPPP---
+PMIC ID (block 3): protected   CRC (block 7): protected
+
+Hub 0x52  MR0/1=5118  SPD5118  MR2 revision=00
+MR3/4 vendor=0E D3
+Ajiatek MR11=00 MR18=00 MR27=00
+MR12=FF MR13=1F MR48=00  WP override: off
+64-byte blocks 0..15: PPPPPPPPPPPPP---
+PMIC ID (block 3): protected   CRC (block 7): protected
+
+Inventory only. No bus reset or system reset performed.

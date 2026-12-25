@@ -1,0 +1,22 @@
+Protocol 7189e04e-6284-4953-a543-a31f89a1a7bf
+Setup 3a997502-647a-4c82-998e-52ef9486a247 AmdSetupRPL
+Cold/warm 1f 19 12 1d 21 1c 20 1e 14 11 13 18 16 15 ff
+eSPI 0x386ee0 [(0, '0x3f8', 7), (15, '0x2e', 2)]
+eSPI 0x391114 [(0, '0x3f8', 7), (15, '0x2e', 2)]
+eSPI 0x856ee0 [(0, '0x3f8', 7), (15, '0x2e', 2)]
+eSPI 0x861114 [(0, '0x3f8', 7), (15, '0x2e', 2)]
+eSPI 0xb55e44 [(0, '0x3f8', 7), (15, '0x2e', 2)]
+eSPI 0xe6efe8 [(0, '0x3f8', 7), (15, '0x2e', 2)]
+A9 AA AB 2DC (2, 255, 255, 15) no overrides
+A9 AA AB 2DC (0, 255, 255, 0) 87958B5A priority=3 method=+90 val=00 DDB759DA priority=3 method=+a0 val=00
+A9 AA AB 2DC (1, 255, 255, 1) 87958B5A priority=3 method=+90 val=01 DDB759DA priority=3 method=+a0 val=01 4B993A83 priority=3 method=+a0 val=ff
+A9 AA AB 2DC (1, 1, 1, 15) DDB759DA priority=3 method=+a0 val=01 4B993A83 priority=3 method=+a0 val=01 AF6D3A6F priority=3 method=+a0 val=01
+A9 AA AB 2DC (1, 2, 0, 15) DDB759DA priority=3 method=+a0 val=01 4B993A83 priority=3 method=+a0 val=02 AF6D3A6F priority=3 method=+a0 val=00
+DDB759DA [('0x387400', 0), ('0x391494', 0), ('0x857400', 0), ('0x861494', 0), ('0xb5609c', 0), ('0xe6f2dc', 0)]
+87958B5A [('0x387060', 1), ('0x391224', 1), ('0x857060', 1), ('0x861224', 1), ('0xb55f2c', 1), ('0xe6f0e4', 1)]
+6BBC4388 [('0x387020', 0), ('0x391204', 0), ('0x857020', 0), ('0x861204', 0), ('0xb55f1c', 0)]
+SMN 50DF4 single-bit tests, set R6: [9]
+87958B5A 0 6BBC4388 0 []
+87958B5A 0 6BBC4388 1 ['2E=87', '2E=87', '2E=07', '2F=12', '2E=EB', 'read-2F=10', '2F=14', '2E=AA']
+87958B5A 1 6BBC4388 0 ['eSPI-init']
+87958B5A 1 6BBC4388 1 ['eSPI-init', '2E=87', '2E=87', '2E=07', '2F=12', '2E=EB', 'read-2F=10', '2F=14', '2E=AA']

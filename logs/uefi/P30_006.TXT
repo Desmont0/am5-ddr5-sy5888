@@ -1,0 +1,10 @@
+v30 EfiResetWarm trial 6 mode D
+tick=0 RTC=19:33:23
+sample 0 48:00/00 4A:00/00
+Last 48:00/00 4A:00/00
+Samples=3000 reads=12000 hits48=0 hits4A=0 runs=1 (first 40 runs logged)
+tick=1 RTC=19:33:53
+P30 WAIT D!
+NEXT BOOT tick=1 RTC=19:34:5
+FOLLOWUP D DIRECT
+P30 CLOSED!

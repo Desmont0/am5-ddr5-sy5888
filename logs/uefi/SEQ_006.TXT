@@ -1,0 +1,7 @@
+DDR5 v12 mode A wait seconds=1
+START STS=06
+PMIC 48 R08/R0A=00/00  PMIC 4A R08/R0A=08/02  Post-P STS=00
+RTC wait seconds=1
+END STS=00
+PMIC 48 R08/R0A=00/00  PMIC 4A R08/R0A=08/02  Post-P STS=00
+Warm reset requested after USB flush.

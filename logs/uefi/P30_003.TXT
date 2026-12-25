@@ -1,0 +1,8 @@
+v30 EfiResetWarm trial 3 mode B
+tick=0 RTC=19:31:7
+Samples=0 reads=0 hits48=0 hits4A=0 runs=0 (first 40 runs logged)
+tick=1 RTC=19:31:37
+P30 WAIT B!
+NEXT BOOT tick=1 RTC=19:31:49
+FOLLOWUP B DIRECT
+P30 CLOSED!

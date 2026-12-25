@@ -1,0 +1,7 @@
+V28 P28_004.TXT trial 4 mode E tick=0 RTC=19:26:46
+PRIME B650M-R BIOS 4016; FADT validated B2:BE
+Continuation after followup
+P28 WAIT E!
+NEXT BOOT tick=1 RTC=19:26:59
+FOLLOWUP E DIRECT
+P28 CLOSED!

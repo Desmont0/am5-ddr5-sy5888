@@ -1,0 +1,14 @@
+console force mode boot filter base ready
+inputs 0 0 255 0 0 0 1 gate 0 read [] write [] b'' pc 0x2222a
+init [('0xfc0003fb', 128), ('0xfc0003fb', 0), ('0xfc0003fb', 128), ('0xfc0003f9', 0), ('0xfc0003f8', 1), ('0xfc0003fb', 3), ('0xfc0003fa', 7), ('0xfc0003fc', 0), ('0xfc0003f8', 27), ('0xfc0003f8', 99)]
+inputs 1 0 255 0 0 0 1 gate 1 read ['0xfc0003fd'] write ['0xfc0003f8'] b'ASSERT on File[F0EC] Line[517]\r\n' pc 0x2222a
+inputs 0 1 255 0 0 0 1 gate 1 read ['0xfc0003fd'] write ['0xfc0003f8'] b'ASSERT on File[F0EC] Line[517]\r\n' pc 0x2222a
+inputs 1 0 2 0 0 0 1 gate 0 read [] write [] b'' pc 0x2222a
+inputs 1 0 2 1 0 0 1 gate 1 read ['0xfc0003fd'] write ['0xfc0003f8'] b'ASSERT on File[F0EC] Line[517]\r\n' pc 0x2222a
+inputs 1 0 255 0 1 0 1 gate 1 read [] write [] b'' pc 0x2222a
+inputs 1 0 255 0 0 1 1 gate 1 read ['0xfc0002fd'] write ['0xfc0002f8'] b'ASSERT on File[F0EC] Line[517]\r\n' pc 0x2222a
+inputs 1 0 255 0 0 0 0 gate 1 read ['0xfc0003fd'] write [] b'' pc 0x1d644
+after event handler, PC relative to part 19h 0x1864
+0xddb759da [('0x387400', 0), ('0x391494', 0), ('0x857400', 0), ('0x861494', 0), ('0xb5609c', 0), ('0xe6f2dc', 0)]
+0xfff9f34d [('0x387428', 0), ('0x3914cc', 0), ('0x857428', 0), ('0x8614cc', 0), ('0xb560bc', 0), ('0xe6f314', 0)]
+0xa0903f98 [('0x387338', 0), ('0x39140c', 0), ('0x857338', 0), ('0x86140c', 0), ('0xb5604c', 0), ('0xe6f25c', 0)]

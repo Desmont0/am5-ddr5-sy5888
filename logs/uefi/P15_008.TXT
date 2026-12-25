@@ -1,0 +1,8 @@
+v15 | Read only | 48/4A R08/R0A | any key during timer cancels
+tick=0 RTC=4:28:36
+ENTRY 48:00/00 4A:00/00
+VERIFY 48:00/00 4A:00/00
+No 08/02 at entry. Control run; no temperature reads.
+END 48:00/00 4A:00/00
+VERIFY 48:00/00 4A:00/00
+Estimate: PASS

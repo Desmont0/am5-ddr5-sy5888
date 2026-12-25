@@ -1,0 +1,12 @@
+P16_005.TXT
+ENTRY 48:00/00 4A:08/02
+Attempt R10=08 on 4A
++10ms 48:00/00 4A:00/00
++1s 48:00/00 4A:00/00
+Both 00/00 after hold.
+P16_006.TXT
+ENTRY 48:00/00 4A:08/02
+Attempt R10=08 on 4A
++10ms 48:00/00 4A:00/00
++1s 48:00/00 4A:00/00
+Both 00/00 after hold.

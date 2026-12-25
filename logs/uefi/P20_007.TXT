@@ -1,0 +1,49 @@
+v20 SY5888 | SMBus READ ONLY | R39/R3A/R08/R0A/R0B/R32/R2F/R04/R05/R06/R07
+tick=0 RTC=6:9:27 48:00/00/08/02/00/80/5E/00/00/00/00 4A:5A/00/08/02/00/80/5E/00/00/00/00
+48 ID 8F61 rev 02
+4A ID 8F61 rev 02
+PMIC 48 xx skipped -- read error
+R00 00 40 00 00 00 00 00 00 08 00 02 00 00 00 00 00
+R10 00 00 00 00 00 2C 20 00 00 04 00 05 60 00 60 60
+R20 CF 78 63 00 00 78 63 78 63 80 88 42 20 22 04 5E
+R30 00 00 80 00 0E 00 00 xx xx 00 00 02 8F 61 00 80
+R40 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+R50 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+R60 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+48 R40-6F readable=48/48 nonzero=0
+PMIC 48 JEDEC fields (post-POST, not measured timings)
+A start=2ms stop=4ms PG=-5%/+7.5%
+B start=2ms stop=4ms PG=-5%/+7.5%
+C start=2ms stop=8ms PG=-5%/+7.5%
+Rail enable fields=ABC
+VR enabled PG output auto
+Error log R04-07: 00 00 00 00 
+B POR not-good/UVLO/OV, event not-good/current: 000 10
+ON R40-42 all zero: order unknown
+OFF R58-5A all zero: order unknown
+PMIC 4A xx skipped -- read error
+R00 00 40 00 00 00 00 00 00 08 00 02 00 00 00 00 00
+R10 00 00 00 00 00 2C 20 00 00 04 00 05 60 00 60 60
+R20 CF 78 63 00 00 78 63 78 63 80 88 42 20 22 04 5E
+R30 00 00 80 00 0E 00 00 xx xx 5A 00 02 8F 61 00 80
+R40 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+R50 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+R60 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+4A R40-6F readable=48/48 nonzero=0
+PMIC 4A JEDEC fields (post-POST, not measured timings)
+A start=2ms stop=4ms PG=-5%/+7.5%
+B start=2ms stop=4ms PG=-5%/+7.5%
+C start=2ms stop=8ms PG=-5%/+7.5%
+Rail enable fields=ABC
+VR enabled PG output auto
+Error log R04-07: 00 00 00 00 
+B POR not-good/UVLO/OV, event not-good/current: 000 10
+ON R40-42 all zero: order unknown
+OFF R58-5A all zero: order unknown
+Diff 48 vs 4A R39=00>5A count=1
+tick=1 RTC=6:9:27 48:00/00/08/02/00/80/5E/00/00/00/00 4A:5A/00/08/02/00/80/5E/00/00/00/00
+48 R39 last valid=00 5A/valid=0/2 changes=0
+4A R39 last valid=5A 5A/valid=2/2 changes=0
+SMBus read errors (incl. vendor area): 0
+Boot: button long | cumulative logs | ENTER stops early
+tick=2 RTC=6:9:30 48:00/00/08/02/00/80/5E/00/00/00/00 4A:5A/00/08/02/00/80/5E/00/00/00/00

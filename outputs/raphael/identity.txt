@@ -1,0 +1,13 @@
+table 00197B00 part16 001B6660 part19 001C6120 sha256 9ece7759f63e2a688b05bf6a6dfad2cfa163879d15c97a4a480e380a50b0f513
+CPUID candidates ['00A60F00', '00A60F12'] exact offsets ['000090B4', '00009350'] Zen5 string False PHX string False
+table 00206B00 part16 002253A0 part19 002361B0 sha256 da48f1b2f9699db3b73621d335da50e3b79f3bf0d7147f4ef93a4d46dc4b3017
+CPUID candidates [] exact offsets [] Zen5 string True PHX string False
+table 00667B00 part16 00686660 part19 00696120 sha256 9ece7759f63e2a688b05bf6a6dfad2cfa163879d15c97a4a480e380a50b0f513
+CPUID candidates ['00A60F00', '00A60F12'] exact offsets ['000090B4', '00009350'] Zen5 string False PHX string False
+table 006D6B00 part16 006F53A0 part19 007061B0 sha256 da48f1b2f9699db3b73621d335da50e3b79f3bf0d7147f4ef93a4d46dc4b3017
+CPUID candidates [] exact offsets [] Zen5 string True PHX string False
+table 00959600 part16 00977450 part19 00987790 sha256 a95fbded37487c84f77a25f79c2d0571bec45b35992432248ab1366cf520383f
+CPUID candidates ['00A70F00', '00A70F52', '00A70F80'] exact offsets [] Zen5 string False PHX string True
+table 00CCC900 part16 00CF05B0 part19 00D01FB0 sha256 9636c3e1a345ec5551984ed8ef176ab5cd8cf1d28418eebd716eb8321c8cb296
+CPUID candidates ['00B20F00', '00B20F40', '00B60F00', '00B60F80'] exact offsets [] Zen5 string False PHX string False
+microcode at 003B4500: 0A60120C

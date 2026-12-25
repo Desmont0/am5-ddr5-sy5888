@@ -1,0 +1,5 @@
+AMD SMBus v10 | 1022:790B rev71 | hex | no SPD/PMIC access
+Port 0B00 initial: 06
+Mode A | control | warm
+Write: no  | Readback: 06
+Ready for warm reset pending final check.

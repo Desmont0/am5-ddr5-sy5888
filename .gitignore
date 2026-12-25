@@ -1,0 +1,10 @@
+work/
+firmware/
+__pycache__/
+*.pyc
+*.efi
+*.obj
+*.exe
+*.zip
+*.CAP
+*.cap

@@ -1,0 +1,45 @@
+v29 | SY5888 | 48 and 4A | R08/R0A | no automatic writes or reset
+tick=0 RTC=19:5:10
+Entry 48:00/00 4A:08/02
+
+PMIC 48 xx skipped -- error
+R00 00 40 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+R10 00 00 00 00 00 2C 20 00 00 04 00 05 60 00 60 60
+R20 CF 78 63 00 00 78 63 78 63 80 88 42 20 22 04 5E
+R30 00 00 80 00 0E 00 00 xx xx 00 00 02 8F 61 00 80
+
+PMIC 4A xx skipped -- error
+R00 00 40 00 00 00 00 00 00 08 00 02 00 00 00 00 00
+R10 00 00 00 00 00 2C 20 00 00 04 00 05 60 00 60 60
+R20 CF 78 63 00 00 78 63 78 63 80 88 42 20 22 04 5E
+R30 00 00 80 00 0E 00 00 xx xx 00 00 02 8F 61 00 80
+A = R14=01 global | B = R10=08 targeted | C = observe only
+One command per flagged PMIC. SY5888 mapping unverified. Power loss possible.
+Use separate events for A/B. ENTER exits without writing.
+A R14=01 48:00/00 4A:08/02
+Y confirms. Any other key cancels.
+Pending address 4A
+Bus OK. Delays exclude SMBus and console overhead.
+Step us=0 48:00/00 4A:00/00 R14=00 R09/0B/33=00/00/00
+Step us=1000 48:00/00 4A:00/00 R14=00 R09/0B/33=00/00/00
+Step us=9000 48:00/00 4A:00/00 R14=00 R09/0B/33=00/00/00
+Step us=90000 48:00/00 4A:00/00 R14=00 R09/0B/33=00/00/00
+Step us=900000 48:00/00 4A:00/00 R14=00 R09/0B/33=00/00/00
+Step us=4000000 48:00/00 4A:00/00 R14=00 R09/0B/33=00/00/00
+Step us=5000000 48:00/00 4A:00/00 R14=00 R09/0B/33=00/00/00
+
+PMIC 48 xx skipped -- error
+R00 00 40 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+R10 00 00 00 00 00 2C 20 00 00 04 00 05 60 00 60 60
+R20 CF 78 63 00 00 78 63 78 63 80 88 42 20 22 04 5E
+R30 00 00 80 00 0E 00 00 xx xx 00 00 02 8F 61 00 80
+
+PMIC 4A xx skipped -- error
+R00 00 40 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+R10 00 00 00 00 00 2C 20 00 00 04 00 05 60 00 60 60
+R20 CF 78 63 00 00 78 63 78 63 80 88 42 20 22 04 5E
+R30 00 00 80 00 0E 00 00 xx xx 00 00 02 8F 61 00 80
+After 10s 48:00/00 4A:00/00
+Immediate and sustained clear on 4A
+Both 00/00 after hold.
+Final 48:00/00 4A:00/00

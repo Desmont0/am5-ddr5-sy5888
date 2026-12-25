@@ -1,0 +1,7 @@
+V28 P28_001.TXT trial 1 mode D tick=0 RTC=19:25:22
+PRIME B650M-R BIOS 4016; FADT validated B2:BE
+OFF start requested (not sensed)
+P28 WAIT D!
+NEXT BOOT tick=1 RTC=19:25:58
+FOLLOWUP D POWER RECOVERY
+P28 CLOSED!
