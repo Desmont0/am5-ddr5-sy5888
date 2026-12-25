@@ -1,5 +1,7 @@
 # Data and source guide
 
+[Agent handoff](AGENTS.md) · [Detailed case](history/CASE.ru.md) · [Per-stage source and evidence](evidence/stages.jsonl) · [Schemas and SQL queries](evidence/README.md) · [Historical mock sources](mocks)
+
 The version numbers identify experiments, not compatible firmware releases. Source in [uefi](uefi) and [linux](linux) is historical. Each tool had its own safety checks and trial labels. **A/B/C/D have different meanings in different versions.** Do not run these tools to inspect the logs.
 
 | Stage | Files in [logs/uefi](logs/uefi) | Purpose |

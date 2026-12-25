@@ -1,0 +1,28 @@
+{
+  "module": "899407D7-99FE-43D8-9A21-79EC328CAC21",
+  "path": [
+    "Setup",
+    "Ai Tweaker",
+    "Advanced Memory Voltages",
+    "PMIC Force Continuous Current Mode"
+  ],
+  "options": [
+    [
+      "Auto",
+      255,
+      16
+    ],
+    [
+      "Enabled",
+      1,
+      0
+    ],
+    [
+      "Disabled",
+      0,
+      0
+    ]
+  ],
+  "PE32offset": 323408,
+  "ifr": "059159105910380028003c03101000ff000907180b1000ff09071b0b00000109071a0b0000002902"
+}

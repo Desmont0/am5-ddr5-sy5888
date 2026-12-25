@@ -1,0 +1,79 @@
+{
+  "bios": "ASUS PRIME B650M-R 4016",
+  "setup": "899407D7-99FE-43D8-9A21-79EC328CAC21",
+  "form": 12384,
+  "IFR": [
+    {
+      "menu": "Ai Tweaker > DRAM Timing Control",
+      "setting": "DDR Training Runtime Reduction",
+      "help": "AUTO - Default code behavior. If OC is ENABLE, DDR Training Runtime Reduction will be DISABLE by DEFAULT\r\nDisable - Force Disable DDR Training Runtime Reduction\r\nEnable - Force Enable DDR Training Runtime Reduction",
+      "questionID": "0x17c",
+      "options": [
+        {
+          "name": "Disabled",
+          "value": 0,
+          "default": false
+        },
+        {
+          "name": "Enabled",
+          "value": 1,
+          "default": false
+        },
+        {
+          "name": "Auto",
+          "value": 255,
+          "default": true
+        }
+      ],
+      "offsetInSetupPE": 341968
+    },
+    {
+      "menu": "Ai Tweaker > DRAM Timing Control",
+      "setting": "Memory Context Restore",
+      "help": "Configure the memory context restore mode. When enabled, DRAM re-retraining is avoided when possible and the POST latency is minimized.",
+      "questionID": "0x3026",
+      "options": [
+        {
+          "name": "Auto",
+          "value": 255,
+          "default": true
+        },
+        {
+          "name": "Enabled",
+          "value": 1,
+          "default": false
+        },
+        {
+          "name": "Disabled",
+          "value": 0,
+          "default": false
+        }
+      ],
+      "offsetInSetupPE": 342008
+    },
+    {
+      "menu": "Ai Tweaker > DRAM Timing Control",
+      "setting": "Power Down Enable",
+      "help": "Power Down Enable",
+      "questionID": "0x17e",
+      "options": [
+        {
+          "name": "Disabled",
+          "value": 0,
+          "default": false
+        },
+        {
+          "name": "Enabled",
+          "value": 1,
+          "default": false
+        },
+        {
+          "name": "Auto",
+          "value": 255,
+          "default": true
+        }
+      ],
+      "offsetInSetupPE": 342097
+    }
+  ]
+}

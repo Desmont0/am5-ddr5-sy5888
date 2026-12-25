@@ -1,0 +1,3 @@
+{"file":"logs/uefi/P17_014.TXT","snapshot_lines":[5,11,33,39],"observed_signature":"6bce07617ae71e8413ad2eff2962446ec0f7cf7e025bbe083474849a0cde085d","reported":"DIRECT"}
+{"file":"logs/uefi/P17_019.TXT","snapshot_lines":[5,11,33,39],"observed_signature":"6bce07617ae71e8413ad2eff2962446ec0f7cf7e025bbe083474849a0cde085d","reported":"DIRECT"}
+{"file":"logs/uefi/P18_005.TXT","snapshot_lines":[5,11,34,40],"observed_signature":"6bce07617ae71e8413ad2eff2962446ec0f7cf7e025bbe083474849a0cde085d","reported":"HANG"}

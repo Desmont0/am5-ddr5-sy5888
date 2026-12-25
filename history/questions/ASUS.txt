@@ -1,0 +1,15 @@
+[Historical working draft. No vendor reply or completed repair recorded. IDs replaced.]
+
+Subject: PRIME B650M-R 4016 / Ryzen 5 7500F - request for early DDR5 PMIC trace on warm reset
+
+Hello ASUS Technical Support,
+
+My PRIME B650M-R with a Ryzen 5 7500F often fails POST on a warm restart, including from UEFI Setup. Powering off and waiting a few seconds usually recovers it. Both individual Patriot Signature 16 GB DDR5-5200 CL42 UDIMMs reproduce the symptom at automatic settings (SPD name 5200 Series, likely PSD516G520081). A borrowed ADATA XPG kit worked. I saw the same symptom with BIOS 3067. The issue predates the diagnostic tests.
+
+Both SPD images have valid base CRC16 A9C7 and report 86 32 for the hub and 8A 8C for PMIC0. Direct device reads returned 0E D3 and 8F 61 respectively. A photographed module has a SY5888. On several boots that reached UEFI both DIMMs showed PMIC R08=08, R0A=02 and R32=80. We have no measurements during the failed POST.
+
+We tested a candidate early firmware path from the 4016 CAP in an offline ARM emulator with synthetic register responses. With a first R08 sample of 08 the tested routine reports F0EC0517 and skips the R32=80 transaction, even if subsequent responses are zero. With 80 followed by 00 it retries and sends R32=80. Simulated platform PMIC control, forced CCM and security policy did not change this decision with the same R08 input. This is a hypothesis from an isolated code path, not a hardware trace.
+
+Could engineering confirm the active path on Raphael and capture R08 before and after the initial R32=00, the first R08 at VR Enable, the presence or absence of R32=80 and the ABL event log on both successful and failed warm resets? Please check if SWB power good is actually lost or a transient or latched event is being sampled. Is there a supported CBS/APCB option or signed test BIOS for this combination that can recheck transient status while preserving fault protection?
+
+Thank you.

@@ -1,0 +1,19 @@
+[Historical working draft. No vendor reply or completed repair recorded. IDs replaced.]
+
+收件人 [vendor sales contact omitted]
+主题 SY5888 DDR5 UDIMM 热重启异常，咨询 SWB Power Good 状态锁存及关断时序
+
+思远半导体技术支持团队，您好！
+
+我们在 Patriot Signature DDR5-5200 16 GB UDIMM 上遇到 AM5 热重启后无法通过 POST 的问题。主板为 ASUS PRIME B650M-R，BIOS 4016，CPU 为 Ryzen 5 7500F。两条内存单独使用时均可复现。另一品牌内存正常。照片中可见 SY5888，两个 PMIC 的 R3B/R3C/R3D 均为 02/8F/61。
+
+成功进入 UEFI 后，曾多次读到 R08/R0A=08/02，也有 00/00。典型配置为 R15=2C、R1A=00、R25=78、R26=63、R2D=22、R2F=5E、R32=80。R04–R07 为零。读取 R40–R6F 时全为零。我们还没有失败 POST 过程中的总线波形。对 BIOS 文件的分析显示，可能存在先发送 R32=00、再检查 R08、最后决定是否发送 R32=80 的路径。
+
+烦请转交 DDR5 PMIC 应用工程师确认以下问题。
+
+1. 在可编程模式下，通过 I²C 正常发送 VR Disable 时，SWB 电压下降前是否已屏蔽内部 Power Good 比较器？若关断前 R08=00，正常软关断是否可能使 R08[3] 置位并保持到下一次 VR Enable 之前？
+2. 若关断前 R08[3] 已为 1，VIN_Bulk 持续供电时，该状态在 VR Disable 后是否保留？此阶段读取 R08 有何有效性限制？
+3. R15[3] 和 R2F[1:0] 是否只影响外部信号？是否有原厂支持的设置，可只在正常软关断期间避免误报，同时保留正常工作时的故障保护？
+4. 能否提供与该版本相符的寄存器手册、关断时序要求、相关勘误、DDR5-5200 UDIMM 推荐配置及核对出厂配置的只读方法？R40–R6F 全零是否为正常的访问限制？如需原厂或模组厂提供更多批次信息，请告知。
+
+谢谢！

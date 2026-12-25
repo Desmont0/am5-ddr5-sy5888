@@ -1,0 +1,30 @@
+[    0.000000] efi: EFI v2.9 by American Megatrends
+[    0.000000] DMI: SMBIOS 3.6.0 present.
+[    0.000000] DMI: ASUS System Product Name/PRIME B650M-R, BIOS 4016 11/21/2026
+[    0.000000] tsc: Detected 3692.822 MHz processor
+[    0.003921] ACPI: Using ACPI (MADT) for SMP configuration information
+[    0.028675] Kernel command line: BOOT_IMAGE=/boot/vmlinuz-lts modules=loop,squashfs,sd-mod,usb-storage quiet pmstep=1 pmhow=normal console=tty0
+[    0.085476] ACPI: Core revision 20260408
+[    0.213308] smpboot: CPU0: AMD Ryzen 5 7500F 6-Core Processor (family: 0x19, model: 0x61, stepping: 0x2)
+[    0.229612] smp: Brought up 1 node, 12 CPUs
+[    0.229612] smpboot: Total of 12 processors activated (88627.72 BogoMIPS)
+[    0.234217] ACPI: PM: Registering ACPI NVS region [mem 0x0a200000-0x0a20ffff] (65536 bytes)
+[    0.234217] ACPI: PM: Registering ACPI NVS region [mem 0x71ce5000-0x73ce4fff] (33554432 bytes)
+[    0.261164] ACPI: Interpreter enabled
+[    0.261176] ACPI: PM: (supports S0 S3 S4 S5)
+[    0.261177] ACPI: Using IOAPIC for interrupt routing
+[    0.261758] ACPI: Enabled 6 GPEs in block 00 to 1F
+[    0.271077] ACPI: PCI Root Bridge [PCI0] (domain 0000 [bus 00-ff])
+[    0.284302] ACPI: PCI: Interrupt link LNKA configured for IRQ 0
+[    0.284302] ACPI: PCI: Interrupt link LNKB configured for IRQ 0
+[    0.284302] ACPI: PCI: Interrupt link LNKC configured for IRQ 0
+[    0.284302] ACPI: PCI: Interrupt link LNKD configured for IRQ 0
+[    0.284302] ACPI: PCI: Interrupt link LNKE configured for IRQ 0
+[    0.284302] ACPI: PCI: Interrupt link LNKF configured for IRQ 0
+[    0.284302] ACPI: PCI: Interrupt link LNKG configured for IRQ 0
+[    0.284302] ACPI: PCI: Interrupt link LNKH configured for IRQ 0
+[    8.569367] piix4_smbus 0000:00:14.0: SMBus Host Controller at 0xb00, revision 0
+[    8.569370] piix4_smbus 0000:00:14.0: Using register 0x02 for SMBus port selection
+[    8.569982] i2c i2c-0: Successfully instantiated SPD at 0x50
+[    8.570348] piix4_smbus 0000:00:14.0: Auxiliary SMBus Host Controller at 0xb20
+[   11.781446] i2c_dev: i2c /dev entries driver

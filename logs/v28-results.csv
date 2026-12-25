@@ -1,0 +1,7 @@
+"File","Trial","Mode","Seconds","Outcome","Note"
+"P28_001.TXT","1","D","36","POWER RECOVERY","OFF start requested (not sensed)"
+"P28_002.TXT","2","D","13","DIRECT","After forced power off"
+"P28_003.TXT","3","E","13","DIRECT","S skipped per user. No confirmed off interval."
+"P28_004.TXT","4","E","13","DIRECT","Continuation after followup"
+"P28_005.TXT","5","D","13","DIRECT","Continuation after followup"
+"P28_006.TXT","6","E","13","DIRECT","Continuation after followup"

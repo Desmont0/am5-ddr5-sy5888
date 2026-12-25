@@ -1,5 +1,9 @@
 # AM5 restart hang · Patriot DDR5-5200 · SY5888 · Ryzen 5 7500F
 
+[Download the SQLite evidence database](https://github.com/Desmont0/am5-ddr5-sy5888/releases/tag/evidence-v2) · 504 indexed files, 92 outcome records, 23,808 register positions including skipped reads. [Query examples](evidence/README.md).
+
+**For AI agents and offline analysis** · [Start here](AGENTS.md) · [33-stage evidence ledger](history/stages.tsv) · [Claims and limits](evidence/claims.jsonl) · [JSONL and SQLite](evidence/README.md) · [Detailed case history in Russian](history/CASE.ru.md)
+
 [Итоги на русском](README.ru.md) · [Experiment index](INDEX.md) · [v31 results](logs/v31.csv) · [BIOS comparison](outputs/raphael/compare-RU.md)
 
 **Closed investigation. Root cause unresolved.** A restart from Windows 11 or Linux often left the system running with a black screen and no apparent POST. Holding the power button, waiting several seconds and powering on usually restored operation. The same PC reportedly restarted normally with borrowed ADATA XPG DDR5-5600. There is no validated firmware fix in this repository.
@@ -27,6 +31,6 @@ The most useful negative result is the last experiment. **Calling UEFI ResetSyst
 
 Run `python summarize.py` from the repository with Python 3.9+ and assertions enabled. It only reads local evidence and regenerates [logs/v31.csv](logs/v31.csv). See [INDEX.md](INDEX.md) for all series, source locations, offline reproduction and limitations. The historical notes are mostly in Russian. Some earlier working hypotheses were subsequently revised.
 
-**Do not boot these experiments on a production machine.** Historical C and shell sources include privileged hardware access, temporary register writes and automatic resets. They are provided for review. There are no bootable binaries, vendor BIOS images, ready-to-flash SPD images or patched firmware releases. Only the recorded subset of tests labelled read-only avoids device writes. This repository does not attempt to support new hardware.
+**Do not boot these experiments on a production machine.** Historical C and shell sources include privileged hardware access, temporary register writes and automatic resets. They are provided for review. There are no bootable binaries, vendor BIOS images, ready-to-flash SPD images or patched firmware releases. Some versions read status while also writing to controllers, selecting SPD pages or resetting the platform. This repository does not attempt to support new hardware.
 
 The original SPD serials were replaced with synthetic identifiers and derived CRC32 values were updated. The two published SPD captures are archival samples. Local paths, unrelated host logs, private conversations and third-party software packages are excluded. The original PmicTest MIT notice is preserved in [uefi/LICENSE.txt](uefi/LICENSE.txt). No blanket license is asserted for third-party material.

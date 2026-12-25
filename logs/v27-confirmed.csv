@@ -1,0 +1,6 @@
+"File","Mode","ElapsedSeconds","LogStatus","UserConfirmed"
+"P27_001.TXT","A","14","UNKNOWN","DIRECT POST"
+"P27_002.TXT","C","13","UNKNOWN","DIRECT POST"
+"P27_003.TXT","D","35","POWER RECOVERY","HANG - power off required, same symptoms as Windows restart"
+"P27_004.TXT","E","13","UNKNOWN","DIRECT POST"
+"P27_005.TXT","B","13","UNKNOWN","DIRECT POST"

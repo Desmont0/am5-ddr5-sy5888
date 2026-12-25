@@ -1,0 +1,22 @@
+230 B8B6F485-E404-498A-9C6E-7279CADA1474 AmdSetupRPL 2016
+0x47e6 FCH Common Options SuppressIf prefixes: ['0a824602']
+0x480a SOC Miscellaneous Control SuppressIf prefixes: ['0a824602']
+0x8379 ESPI Configuration Options SuppressIf prefixes: []
+0x88b2 ESPI Enable Question 0x116 VarOffset 0x62 [('Disabled', 0), ('Enabled', 1), ('Auto', 15)]
+0x88da ESPI ABL Init Question 0x117 VarOffset 0x2dc [('Disabled', 0), ('Enabled', 1), ('Auto', 15)]
+0x9b22 ABL Console Out Control Question 0x15d VarOffset 0xa9 [('Auto', 2), ('Enable', 1), ('Disable', 0)]
+0x9b56 ABL Console Out Boot Mode Select Question 0x15e VarOffset 0xaa [('ALL', 255), ('S3/S0i3 only', 2), ('Normal boot only', 1)]
+0x9b98 ABL PMU message Control Question 0x15f VarOffset 0xab [('Auto', 255), ('Detailed debug message', 3), ('Coarse debug message', 10), ('Stage completion', 200), ('Assertion message', 201), ('Firmware completion message only', 254)]
+107 61F0BA73-93A9-419D-BD69-ADE3C5D5217B AmdSetupSTXKRK 2245
+Serial selector: True
+105 95BA4462-7EF0-49A3-9702-6896C39E414C AmdSetupPHX 2111
+Serial selector: True
+103 2848A12F-3F86-47C7-81D8-D3FD47B205B2 AmdSetupRPL 2016
+0xe166 FCH Common Options SuppressIf prefixes: ['0a824602']
+0xe18a SOC Miscellaneous Control SuppressIf prefixes: ['0a824602']
+0x11cf9 ESPI Configuration Options SuppressIf prefixes: []
+0x12232 ESPI Enable Question 0x116 VarOffset 0x62 [('Disabled', 0), ('Enabled', 1), ('Auto', 15)]
+0x1225a ESPI ABL Init Question 0x117 VarOffset 0x2dc [('Disabled', 0), ('Enabled', 1), ('Auto', 15)]
+0x134a2 ABL Console Out Control Question 0x15d VarOffset 0xa9 [('Auto', 2), ('Enable', 1), ('Disable', 0)]
+0x134d6 ABL Console Out Boot Mode Select Question 0x15e VarOffset 0xaa [('ALL', 255), ('S3/S0i3 only', 2), ('Normal boot only', 1)]
+0x13518 ABL PMU message Control Question 0x15f VarOffset 0xab [('Auto', 255), ('Detailed debug message', 3), ('Coarse debug message', 10), ('Stage completion', 200), ('Assertion message', 201), ('Firmware completion message only', 254)]

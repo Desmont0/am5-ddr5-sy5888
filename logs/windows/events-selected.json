@@ -1,0 +1,61 @@
+[
+  {
+    "utc": "2026-12-24T20:13:29.9462885Z",
+    "provider": "Microsoft-Windows-Kernel-Power",
+    "event_id": 41,
+    "fields": {
+      "BugcheckCode": "0",
+      "SleepInProgress": "0",
+      "PowerButtonTimestamp": "0",
+      "BootAppStatus": "0",
+      "Checkpoint": "0",
+      "ConnectedStandbyInProgress": "false",
+      "SystemSleepTransitionsToOn": "0",
+      "BugcheckInfoFromEFI": "false",
+      "LongPowerButtonPressDetected": "false",
+      "WHEABootErrorCount": "0"
+    }
+  },
+  {
+    "utc": "2026-12-24T20:13:33.4145629Z",
+    "provider": "EventLog",
+    "event_id": 6008,
+    "fields": {}
+  },
+  {
+    "utc": "2026-12-24T20:13:28.8382199Z",
+    "provider": "Microsoft-Windows-Kernel-General",
+    "event_id": 12,
+    "fields": {}
+  },
+  {
+    "utc": "2026-12-24T19:44:14.7934370Z",
+    "provider": "Microsoft-Windows-Kernel-Power",
+    "event_id": 566,
+    "fields": {}
+  },
+  {
+    "utc": "2026-12-24T19:40:21.9525830Z",
+    "provider": "Microsoft-Windows-Kernel-Power",
+    "event_id": 566,
+    "fields": {}
+  },
+  {
+    "utc": "2026-12-24T18:25:09.4518991Z",
+    "provider": "Microsoft-Windows-Kernel-Power",
+    "event_id": 566,
+    "fields": {}
+  },
+  {
+    "utc": "2026-12-24T18:24:42.6686160Z",
+    "provider": "Microsoft-Windows-Kernel-Power",
+    "event_id": 566,
+    "fields": {}
+  },
+  {
+    "utc": "2026-12-24T17:03:38.8433526Z",
+    "provider": "Microsoft-Windows-Kernel-General",
+    "event_id": 12,
+    "fields": {}
+  }
+]

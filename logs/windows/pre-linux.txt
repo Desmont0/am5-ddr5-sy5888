@@ -1,0 +1,8 @@
+Windows 11 | 2026-12-24T19:45:40.4419355+03:00
+Caption        : Майкрософт Windows 11 Pro
+Version        : 10.0.26200
+HypervisorPresent : False
+VirtualizationFirmwareEnabled : False
+Stopped AIDA64Driver
+Stopped amdi2c
+Stopped HWiNFO_215

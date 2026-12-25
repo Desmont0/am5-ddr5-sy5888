@@ -1,0 +1,23 @@
+[Historical working draft. No vendor reply or completed repair recorded. IDs replaced.]
+
+Subject: DDR5-5200 16 GB Signature UDIMM warm restart failure on AM5 and component IDs in SPD
+
+Hello Patriot Technical Support,
+
+Could you check the factory SPD and component combination for two Patriot Signature DDR5-5200 16 GB UDIMMs? The visible label details appear to match PSD516G520081. Both modules identify as "5200 Series" and date to week 16 of 2025. Their SPD serial numbers are 00000001 and 00000002. They came from a batch of 50. The attached register and SPD records cover only these two modules.
+
+On a Ryzen 5 7500F and an ASUS PRIME B650M-R, restarting from Windows or UEFI Setup often leaves the system with a black screen before POST. Powering off and waiting before switching on can restore boot. I have seen this with BIOS 3067 and 4016, including with either Patriot DIMM on its own. I have also seen a DRAM diagnostic LED on an MSI B650M-P with a Ryzen 5 7500F. A borrowed ADATA XPG kit worked on the ASUS system. MemTest86 and TestMem5 did not report errors. There have also been spontaneous restarts at idle.
+
+The problem predates the diagnostic tests. Earlier tests included temporary PMIC status acknowledgement and temporary SPD hub page selection with restoration. No SPD EEPROM or PMIC MTP programming was performed during this investigation.
+
+Both 1024-byte SPD images have a valid base CRC16 of 0xA9C7 and differ only at offsets 519 and 520. The values in bytes 1 and 192 are both 0x09. Bytes 70 through 93 are all zero. The primary timings match 5200 MT/s, 42-42-42-84 at 1.1 V.
+
+Both modules show these discrepancies. All byte pairs below are hexadecimal, in read order.
+
+- SPD hub vendor at offsets 194-195 is 86 32 (Montage). MR3/MR4 report 0E D3 (Ajiatek).
+- PMIC0 vendor at offsets 198-199 is 8A 8C (Richtek). R3C/R3D report 8F 61 (Shenzhen Think Future Semiconductor).
+- Both SPD images list Micron DRAM (80 2C), with no stepping (FF). One photographed module carries a SY5888 and DRAM marked PT056 with a separate TP marking. SpecTek's mark decoder maps PT056 to SUU2G8Y52KB8RZ. The DRAM component decoder indicates DDR5, 2G x 8, 1.1 V. The photo could not be tied to a specific SPD serial number.
+
+Could you confirm whether this is an approved build and SPD revision, including the hub and PMIC IDs? Could you compare these dumps against your factory image for this exact configuration and confirm qualification at DDR5-5200 CL42 for repeated warm resets on AM5? Please advise if a revised module, service procedure or batch replacement is available.
+
+Thank you.

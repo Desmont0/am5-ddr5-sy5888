@@ -1,0 +1,11 @@
+[Historical working draft. No vendor reply or completed repair recorded. IDs replaced.]
+
+Subject: PRIME B650M-R 4016, Raphael 7500F, request for ABL serial trace during DDR5 warm reset
+
+Please confirm the supported early ABL capture procedure for this board and BIOS. Warm restart can hang before keyboard initialization with either Patriot 16 GB DDR5-5200 CL42 UDIMM. Removing power for several seconds usually allows POST. ADATA worked on the same board. The failure predates diagnostic experiments.
+
+CPU signature 00A60F12, microcode 0A60120C. Candidate ABL type 30h table at CAP offset 00197B00, part 19h at 001C6120. On successful boots we have observed R08/R0A = 08/02 and 00/00 on the SY5888. During failed POST we have no bus or ABL trace. Offline emulation of the candidate code path suggests looking for ASSERT on File[F0EC] Line[517]. This is a prediction, not a recorded failure.
+
+The RPL setup data reports ABL Console Out Control Auto, boot mode ALL, PMU messages Auto and ESPI ABL Init Auto. The FCH and SOC links are suppressed in both RPL forms. Does this retail image route ABL to the COM header, an eSPI debug interface, or neither? Please specify the supported output, electrical interface, baud/framing and initialization procedure, or supply a signed diagnostic build and a supported way to capture the trace. Can a failed boot log be retrieved on the next boot?
+
+Please compare good and failed resets at the first R08 before and after R32=00, R08 at VR Enable, the presence and acknowledgment of R32=80, VDDQ settling and entry into memory training. Please verify whether a latched event needs device-specific handling. We are not requesting that protection be disabled.

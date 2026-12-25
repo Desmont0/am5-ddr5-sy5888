@@ -1,0 +1,11 @@
+[Historical working draft. No vendor reply or completed repair recorded. IDs replaced.]
+
+Subject — PRIME B650M-R BIOS 4016, Ryzen 5 7500F, intermittent DRAM POST hang during restart
+
+A warm restart from UEFI or an OS can leave the system powered with no POST. Powering off and waiting before switching on usually recovers it. The symptom follows multiple Patriot DDR5-5200 modules from one batch, including individual DIMMs. Borrowed ADATA DDR5-5600 worked in the same PC. A second 7500F system on MSI B650M-P showed similar symptoms with its DRAM LED on.
+
+Two sample SPD images report module ID bytes 85 02, part number "5200 Series", and SPD bytes 194–201 of 86 32 80 15 8A 8C 82 12. PMIC package marking reads SY5888. On completed boots we sometimes see R08=08 and R0A=02. In one small UEFI series, all three restarts with that pair on at least one DIMM hung and five with both clear succeeded. These measurements precede restart. We cannot observe the failed POST directly.
+
+Could engineering distinguish the two PMIC checkpoints in a reproduction? Offline tracing of the likely Raphael Memory ABL in BIOS 4016 suggests F0EC0517 before VR enable, with retries on R08 mask 80h, versus F0EC0644 after VR enable, with retries on mask 3Ch. Neither ASSERT has been captured on a failing machine.
+
+Please compare cold power-on and failed warm restart, logging channel and slot, SMBus transaction results, R04–R06, R08 after R32=00, whether R32=80 was reached, subsequent R08 samples and R0A. Can you confirm whether a bounded recheck of an isolated transient R08=08 before enable is appropriate for this PMIC, while retaining shutdown on persistent faults? Is there a validated BIOS update or module vendor advisory for this combination?

@@ -1,0 +1,62 @@
+#include "../uefi/HubV5.c"
+static int count,bad,absent;
+static int pg=3,reads,writes,mode;
+static UINT8 expected(int i){return i==2?18:(i/128*13+i%128);}
+static EFI_STATUS EFIAPI mock(const EFI_SMBUS_HC_PROTOCOL *p, EFI_SMBUS_DEVICE_ADDRESS a,EFI_SMBUS_DEVICE_COMMAND c, EFI_SMBUS_OPERATION op,BOOLEAN pec,UINTN *len, VOID *data){
+ UINTN addr=a.SmbusDeviceAddress;
+ if((addr!=80&&addr!=82)||op!=EfiSmbusReadByte||*len!=1)bad++;
+ count++;
+ switch(c){
+ case 0:*(UINT8*)data=81;break;
+ case 1:*(UINT8*)data=24;break;
+ case 2:*(UINT8*)data=21;break;
+ case 3:*(UINT8*)data=134;break;
+ case 4:*(UINT8*)data=50;break;
+ case 12:if(mode)return EFI_DEVICE_ERROR;*(UINT8*)data=addr==80?8:128;break;
+ case 13:*(UINT8*)data=mode?reads++:0;break;
+ case 48:*(UINT8*)data=0;break;
+ default:bad++;
+ }
+ return 0;
+}
+static int has(char *s){for(int i=0;i<used;i++){int j=0;while(i+j<used && s[j] && logbuf[i+j]==s[j])j++;if(!s[j])return 1;}return 0;}
+static EFI_SMBUS_HC_PROTOCOL bus={.Execute=mock};
+static EFI_STATUS EFIAPI locate(EFI_GUID*g,VOID*r,VOID**p){if(absent)return EFI_NOT_FOUND;*p=&bus;return 0;}
+static EFI_STATUS EFIAPI msg(EFI_SIMPLE_TEXT_OUTPUT_PROTOCOL*p,CHAR16*s){return 0;}
+static EFI_STATUS EFIAPI clear(EFI_SIMPLE_TEXT_OUTPUT_PROTOCOL*p){return 0;}
+static EFI_SIMPLE_TEXT_OUTPUT_PROTOCOL o={.OutputString=msg,.ClearScreen=clear};
+
+static EFI_FILE_PROTOCOL file;
+static int files=1,flushes,reset,kpos;
+static int scenario,ticks; static CHAR16 *keys=L"MVCNCY"; static EFI_STATUS EFIAPI pause1(UINTN n){ticks++;return 0;}
+static EFI_STATUS EFIAPI op(EFI_FILE_PROTOCOL*p,EFI_FILE_PROTOCOL**f,CHAR16*n,UINT64 m,UINT64 attr){
+ *f=&file;if(n[4]=='.')return 0;
+ int id=10*(n[5]-48)+n[6]-48;
+ if(m==1)return id<=files?0:EFI_NOT_FOUND;
+ if(id!=files+1)bad++; files++;return 0;
+}
+static EFI_STATUS EFIAPI closef(EFI_FILE_PROTOCOL*p){return 0;}
+static EFI_STATUS EFIAPI flush(EFI_FILE_PROTOCOL*p){flushes++;return scenario==2 && flushes==14?EFI_DEVICE_ERROR:0;}
+static EFI_STATUS EFIAPI wr(EFI_FILE_PROTOCOL*p,UINTN*n,VOID*d){return 0;}
+static EFI_STATUS EFIAPI volume(EFI_SIMPLE_FILE_SYSTEM_PROTOCOL*v,EFI_FILE_PROTOCOL**r){*r=&file;return 0;}
+static EFI_SIMPLE_FILE_SYSTEM_PROTOCOL vol={.OpenVolume=volume};
+static EFI_LOADED_IMAGE_PROTOCOL li;
+static EFI_STATUS EFIAPI handle(EFI_HANDLE h,EFI_GUID*g,VOID**p){*p=h?(VOID*)&li:(VOID*)&vol;return 0;}
+static EFI_STATUS EFIAPI waitkey(UINTN n,EFI_EVENT*e,UINTN*i){return 0;}
+static EFI_STATUS EFIAPI readkey(EFI_SIMPLE_TEXT_INPUT_PROTOCOL*p,EFI_INPUT_KEY*k){k->UnicodeChar=keys[kpos]?keys[kpos++]:13;return 0;}
+static VOID EFIAPI restart(EFI_RESET_TYPE t,EFI_STATUS s,UINTN n,VOID*d){if(scenario==0?(t!=EfiResetCold||flushes!=10):(scenario!=1||t!=EfiResetWarm||flushes!=12))bad++;reset++;}
+static EFI_SIMPLE_TEXT_INPUT_PROTOCOL in={.ReadKeyStroke=readkey,.WaitForKey=(VOID*)1};
+static EFI_RUNTIME_SERVICES rt={.ResetSystem=restart};
+static EFI_BOOT_SERVICES b={.Stall=pause1,.LocateProtocol=locate,.HandleProtocol=handle,.WaitForEvent=waitkey};
+static EFI_SYSTEM_TABLE st={.ConOut=&o,.BootServices=&b,.ConIn=&in,.RuntimeServices=&rt};
+int test(void){
+ file.Open=op;file.Write=wr;file.Flush=flush;file.Close=closef;
+
+
+ keys=L"R";efi_main((VOID*)1,&st);
+ if(!has("---P------------")||!has("-------P--------")||!has("Montage")||count!=64)bad++;
+ mode=1;efi_main((VOID*)1,&st);
+ if(!has("????????????????")||!has("CRC (block 7): unknown"))bad++;
+ absent=1;efi_main((VOID*)1,&st);
+ return bad||!has("host unavailable")||flushes!=4||files!=5;
+}

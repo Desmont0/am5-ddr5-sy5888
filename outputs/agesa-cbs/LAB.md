@@ -9,7 +9,7 @@ Use Python 3 with unicorn 2.1.4 and capstone 5. From the archive root place a us
     python outputs/agesa-cbs/retry_lab.py
     python outputs/agesa-cbs/ack_lab.py
 
-The supplied SPD fixtures have bytes 517–520 zeroed for privacy. They are simulation inputs only. They are never to be programmed. The scripts reuse the trial function of the included emulate.py. In the full harness, a single DIMM is modeled at a time. Delays, device access and services are stubbed. Error dispatch returns artificially. A zero enable column means the tested code did not request R32=80 in this pass. It says nothing about actual rail state or subsequent POST.
+In this published edition the supplied SPD fixtures have bytes 517–520 replaced with synthetic identifiers for privacy. They are simulation inputs only. They are never to be programmed. The scripts reuse the trial function of the included emulate.py. In the full harness, a single DIMM is modeled at a time. Delays, device access and services are stubbed. Error dispatch returns artificially. A zero enable column means the tested code did not request R32=80 in this pass. It says nothing about actual rail state or subsequent POST.
 
 ## Findings
 
